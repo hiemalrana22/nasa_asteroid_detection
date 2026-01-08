@@ -1,0 +1,18 @@
+{
+  "hazardous": "pha",
+  "relative_velocity_km_s": null,
+  "miss_distance_km": null,
+  "diameter_km_min": null,
+  "diameter_km_max": "diameter",
+  "absolute_magnitude_h": "H",
+  "orbit_id": "orbit_id",
+  "e": "e",
+  "a": "a",
+  "q": "q",
+  "i": "i",
+  "om": "om",
+  "w": "w",
+  "ma": "ma",
+  "n": "n",
+  "moid_au": "moid_ld"
+}

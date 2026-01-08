@@ -1,0 +1,8 @@
+numpy>=1.26,<2.0.0
+pandas>=2.2
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+xgboost>=2.0
+shap>=0.42,<0.45
+umap-learn>=0.5

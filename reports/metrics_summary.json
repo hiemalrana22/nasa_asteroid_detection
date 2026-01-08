@@ -1,0 +1,37 @@
+{
+  "class_counts": {
+    "hazardous": 2066,
+    "non_hazardous": 936537,
+    "positive_ratio": 0.002201143614499421
+  },
+  "best_model": "xgboost",
+  "cv_results": [
+    {
+      "name": "logistic_regression",
+      "roc_auc_mean": 0.9991836596022102,
+      "pr_auc_mean": 0.6847227965756947,
+      "precision_mean": 0.3001018394620505,
+      "recall_mean": 0.9980652934226993,
+      "f1_mean": 0.46145225411883095,
+      "best_threshold": 0.7766974671713303
+    },
+    {
+      "name": "random_forest",
+      "roc_auc_mean": 0.9997549906962536,
+      "pr_auc_mean": 0.998436184340945,
+      "precision_mean": 0.7512082669200123,
+      "recall_mean": 0.9995157384987893,
+      "f1_mean": 0.857434417767639,
+      "best_threshold": 0.0025
+    },
+    {
+      "name": "xgboost",
+      "roc_auc_mean": 0.9998983955276302,
+      "pr_auc_mean": 0.972403603031901,
+      "precision_mean": 0.3001017759447145,
+      "recall_mean": 0.9995157384987893,
+      "f1_mean": 0.46160720025003255,
+      "best_threshold": 0.00012799585238099098
+    }
+  ]
+}

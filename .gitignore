@@ -1,0 +1,7 @@
+data/
+*.csv
+*.zip
+*.h5
+*.pkl
+__pycache__/
+.env
